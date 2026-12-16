@@ -1,0 +1,1 @@
+Acá viven los comandos propios de Melu: un archivo por tarea que repite (`presupuesto.md`, `semana.md`…), con los pasos para hacerla siempre igual. Los arma `/aprende` y están listados en `CLAUDE.md`.

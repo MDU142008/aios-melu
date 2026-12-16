@@ -23,7 +23,7 @@ Los comandos son atajos para cosas puntuales. Se escriben con `/`:
 - **/perfiles**: una vez, después de /empezar. Registra tus perfiles de Chrome para que Claude pueda entrar a tus cuentas (mail, WhatsApp Web, etc.) por el perfil correcto.
 - **/whatsapp**: leer un chat o mandar un mensaje o un archivo por tu WhatsApp Web. Nunca manda nada que no hayas visto.
 - **/cerrar**: cuando terminás por hoy. Claude no se acuerda de una charla a la otra; lo que recuerda es lo que queda anotado en esta carpeta. Con /cerrar anota en qué quedó cada cosa y cuál es el próximo paso.
-- **/aprende**: cuando le explicaste cómo querés algo que vas a volver a pedir (un presupuesto, un tipo de mensaje). Lo guarda como un comando tuyo con nombre, y la próxima vez sale igual sin explicarlo de nuevo.
+- **/aprende**: cuando le explicaste cómo querés algo que vas a volver a pedir (un presupuesto, un tipo de mensaje). Lo guarda como un comando tuyo con nombre, y la próxima vez se lo pedís por el nombre y sale igual, sin explicarlo de nuevo.
 - **/ordenar**: cada una o dos semanas. Revisa que lo anotado siga siendo cierto, archiva lo terminado y te pregunta qué mejorar.
 
 ## Tres cosas que conviene saber

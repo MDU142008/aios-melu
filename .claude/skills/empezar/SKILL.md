@@ -1,6 +1,6 @@
 ---
 name: empezar
-description: Entrevista de arranque que arma el sistema a la medida de Melu, para toda su vida (trabajo, proyectos personales, aprendizaje, metas, casa, plata), no solo un negocio. Escribe su perfil, sus proyectos, cómo le gusta que le escriban y los primeros comandos para lo que hace seguido. Usar la primera vez (cuando yo/perfil.md dice PENDIENTE) o cuando pide rehacerlo. Triggers - /empezar, "armá mi sistema", "empecemos", "configurate", "rehacé mi perfil".
+description: Entrevista de arranque que arma el sistema a la medida de Melu, para toda su vida (trabajo, proyectos personales, aprendizaje, metas, casa, plata), no solo un negocio. Escribe su perfil, sus proyectos, cómo le gusta que le escriban y sus primeros comandos propios para lo que hace seguido. Usar la primera vez (cuando yo/perfil.md dice PENDIENTE) o cuando pide rehacerlo. Triggers - /empezar, "armá mi sistema", "empecemos", "configurate", "rehacé mi perfil".
 ---
 
 # /empezar: armar el sistema para Melu
@@ -27,8 +27,8 @@ Objetivo: que al terminar, el sistema la conozca entera (no solo su trabajo) y t
 
 1. `yo/perfil.md` completo (sacá la palabra `PENDIENTE`). Secciones: quién es, su semana, sus metas, personas importantes, herramientas, cómo le gusta que le escriban, qué no se toca. Solo lo que cambia cómo la ayudás; nada de relleno. Se carga en cada charla, así que corto (menos de 80 líneas).
 2. `proyectos/<nombre>/ESTADO.md` por cada frente de la parte 2: qué es, en qué está (con fecha de hoy), quiénes, próximo paso.
-3. `.claude/output-styles/melu.md`: reescribilo con lo de la parte 5, manteniendo el frontmatter. Reglas concretas y un ejemplo bueno y uno malo sacados de lo que ella dijo.
-4. Un comando en `.claude/skills/<nombre>/SKILL.md` para cada una de las 2 o 3 tareas de la parte 4 que más tiempo le sacan, con el procedimiento que ella describió (mismo formato que `/aprende`). Nombres cortos en castellano que ella recuerde (`/presupuesto`, `/semana`…). Sumalos a la sección "Comandos" de `CLAUDE.md`.
+3. Cómo le gusta que le escriban (parte 5) va en `yo/perfil.md`, sección "Cómo le gusta que le escriban": reglas concretas y un ejemplo bueno y uno malo sacados de lo que ella dijo. No toques nada dentro de `.claude/`: es una carpeta protegida y el guardado se frena.
+4. Un comando propio en `comandos/<nombre>.md` para cada una de las 2 o 3 tareas de la parte 4 que más tiempo le sacan, con el procedimiento que ella describió, siguiendo los pasos 3 y 5 de `/aprende` (el archivo y su línea en `CLAUDE.md`). Nombres cortos en castellano que ella recuerde (`presupuesto`, `semana`…). Lo que falte saber para que el comando ande (una lista de precios, un ejemplo real) anotalo adentro como "Falta:" y pedíselo en el cierre.
 5. Una entrada en `decisiones.md`: "Sistema armado con /empezar", fecha y lo principal.
 
 ## Cierre

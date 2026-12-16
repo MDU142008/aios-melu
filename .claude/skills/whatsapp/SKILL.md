@@ -5,7 +5,7 @@ description: Usar el WhatsApp de Melu desde WhatsApp Web en su Chrome real (Clau
 
 # WhatsApp
 
-Usar el WhatsApp de Melu (personal o Business) desde `https://web.whatsapp.com`, en su Chrome real, con las herramientas de Claude in Chrome. Los pasos salen de uso real en otro sistema (probados en diciembre de 2026); WhatsApp Web cambia seguido: si algo resultó distinto, corregí este archivo en el momento, con la fecha.
+Usar el WhatsApp de Melu (personal o Business) desde `https://web.whatsapp.com`, en su Chrome real, con las herramientas de Claude in Chrome. Los pasos salen de uso real en otro sistema (probados en diciembre de 2026); WhatsApp Web cambia seguido: si algo resultó distinto, anotalo en el momento, con la fecha, en `comandos/whatsapp-notas.md` (creálo si no existe) y leé ese archivo cada vez antes de empezar: lo que diga ahí le gana a esto.
 
 ## 0. Antes de tocar nada
 
