@@ -4,12 +4,10 @@ Una carpeta que Claude usa para conocerte y ayudarte cada vez mejor, en todo: tu
 
 ## Cómo se instala
 
-Necesitás la app de Claude de escritorio (Windows o Mac) con plan Pro o Max.
+Necesitás la app de Claude de escritorio para Windows con plan Pro o Max.
 
 1. En esta página: botón verde **Code** → **Download ZIP**.
-2. Andá a Descargas y descomprimí el ZIP en **Documentos**:
-   - Windows: clic derecho en el ZIP → **Extraer todo** → cambiá el destino a Documentos → Extraer.
-   - Mac: doble clic en el ZIP y arrastrá la carpeta que aparece a Documentos.
+2. Andá a Descargas → clic derecho en el ZIP → **Extraer todo** → cambiá el destino a **Documentos** → Extraer. (Si hacés doble clic en el ZIP, Windows lo muestra como carpeta pero no lo extrae: usá Extraer todo.)
 3. Te queda la carpeta `aios-melu-main`. Abrila: tiene que tener adentro `README` y `CLAUDE`. Si adentro hay otra carpeta igual, la buena es la de adentro. Podés renombrarla (por ejemplo `Mi sistema`).
 4. Abrí la app de Claude → pestaña **Code** → elegí trabajar **en esta compu (local)**, no en la nube → elegí esa carpeta. Si pregunta si confiás en la carpeta, decí que sí.
 5. Escribí **/empezar** y contestá. Podés escribir o dictar, en desorden, como te salga.
@@ -35,7 +33,7 @@ Los comandos son atajos. Se escriben con `/`:
 - **Si te pide permiso muy seguido**: en el cuadro de mensaje hay un selector de modo. **Auto** te pregunta mucho menos; si no lo ves, dejá el que viene.
 - **Plata, contraseñas y mensajes a otros**: Claude nunca paga ni transfiere, nunca escribe tus contraseñas (las escribís vos en la página) y no le manda nada a nadie sin que se lo pidas.
 - **Tus datos**: lo que charlás se procesa en Claude como cualquier charla. Lo que Claude anota de vos queda en esta carpeta, en tu compu; no vuelve a esta página ni se publica.
-- **Respaldo**: si la carpeta está en OneDrive, iCloud o Google Drive, se respalda sola. En ese caso, clic derecho en la carpeta → **Mantener siempre en este dispositivo** (si no, Claude no la lee bien). Usala desde una sola compu.
+- **Respaldo**: si Documentos está en OneDrive (pasa en muchas compus con Windows), se respalda sola. En ese caso, clic derecho en la carpeta → **Mantener siempre en este dispositivo** (si no, Claude no la lee bien). Usala desde una sola compu.
 - **No descomprimas una versión nueva encima de tu carpeta**: borrarías lo tuyo. Para actualizar, usá /actualizar.
 
 ## Si algo no anda
