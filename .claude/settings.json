@@ -35,7 +35,11 @@
       "Bash(cp *)",
       "Bash(open -R *)",
       "Bash(open -na \"Google Chrome\" *)",
-      "Bash(plutil -extract *)"
+      "Bash(plutil -extract *)",
+      "PowerShell(Invoke-WebRequest https://github.com/MDU142008/aios-melu/*)",
+      "PowerShell(Expand-Archive *)",
+      "Bash(curl -sL -o /tmp/aios-melu.zip https://github.com/MDU142008/aios-melu/*)",
+      "Bash(unzip -q /tmp/aios-melu.zip *)"
     ],
     "deny": []
   }
