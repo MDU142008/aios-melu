@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "outputStyle": "melu",
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebSearch",
+      "WebFetch",
+      "PowerShell(Get-Content *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Get-Date *)",
+      "PowerShell(Start-Process \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" *)",
+      "PowerShell(Start-Process \"C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe\" *)"
+    ],
+    "deny": []
+  }
+}
