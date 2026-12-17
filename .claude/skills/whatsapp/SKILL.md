@@ -35,7 +35,7 @@ WhatsApp Web está iniciado en UN perfil de Chrome: el que diga `yo/chrome-perfi
 
 ## 3. Leer un chat
 
-Una captura para ver la conversación y `javascript_tool` para el texto exacto: cada mensaje es un `#main [role="row"]`; adentro, los de ella van en un contenedor con clase `message-out` y los del otro en `message-in` (el ícono `tail-out`/`tail-in` aparece solo en el primero de cada tanda: usalo solo de respaldo).
+Una captura para ver la conversación y `javascript_tool` para el texto exacto: cada mensaje es un `#main [role="row"]`; para saber quién lo mandó, mirá el `aria-label` que empieza con "Tú:" (de ella) o con el nombre del contacto. Ojo: en una tanda seguida del mismo autor puede venir solo en el primero, igual que el ícono `tail-out`/`tail-in`; los siguientes son del mismo autor que el anterior (visto 2026-12-16; las clases `message-in`/`message-out` no existían).
 
 Los audios no se pueden escuchar desde acá. Si WhatsApp muestra debajo del audio la transcripción ("Ver transcripción"), leela. Si no, decíselo y seguí con el resto.
 
